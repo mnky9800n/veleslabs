@@ -9,7 +9,6 @@ assets/storm.mp4               hero background loop
 assets/storm-poster.jpg        first frame, shown before the video loads
 assets/og-2.png                social card, a screenshot of the hero
 assets/logo.png, favicon.png   marks
-assets/expert-analytics.png    partner logo, on the market tab
 assets/*.jpg                   headshots
 assets/veles-mark.png          the VL mark at 512px
 ```
@@ -37,10 +36,6 @@ instead, so the poster needs to stay a frame that works as a still.
 The market numbers are headline figures, so they are stat tiles rather than a
 chart, and each one keeps a link to its source. The big numbers stay in ink;
 teal and purple only appear as the rule above each tile.
-
-`assets/expert-analytics.png` came from the Expert Analytics site, downscaled
-from their full-resolution logo with its transparency intact. Worth confirming
-with them that they are happy to be named and shown as a partner.
 
 ### Replacing the background video
 
