@@ -19,7 +19,7 @@ Everything lives in `index.html`: copy, CSS, the rig drawing, and the tab
 script. Open it in a browser to see a change.
 
 The four tabs are real tab panels, not separate pages. Each one has a hash
-(`#company`, `#what-we-do`, `#market`, `#who-we-are`) so you can link straight to
+(`#company`, `#what-we-do`, `#who-we-are`) so you can link straight to
 it. The
 hashes deliberately do not match the panel element ids, otherwise the browser
 jumps down the page on load and draws a focus ring around the whole panel.
