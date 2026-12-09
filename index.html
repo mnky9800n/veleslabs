@@ -3,24 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>veles research</title>
+<title>veles labs</title>
 <link rel="icon" sizes="32x32" href="assets/favicon-32.png">
 <link rel="icon" sizes="128x128" href="assets/favicon.png">
 <style>
-html,body{height:100%;margin:0}
-body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;
-  font-family:Consolas,"Lucida Console",Menlo,monospace;color:#111;background:#fff}
-h1{margin:0;font-size:2rem;font-weight:600}
-p{margin:0}
-a{color:inherit}
-footer{position:fixed;bottom:1.2rem;left:1rem;right:1rem;text-align:center;font-size:.85rem}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding:1.5rem 1.25rem;
+  font-family:Consolas,"Lucida Console",Menlo,monospace;color:#111;background:#F7F5F0;text-align:center;
+  -webkit-text-size-adjust:100%}
+main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem}
+img{width:96px;height:auto}
+h1{margin:0;font-size:clamp(1.5rem,7vw,2rem);font-weight:600}
+p{margin:0;max-width:34rem;line-height:1.4}
+a{color:inherit;overflow-wrap:anywhere}
+footer{font-size:.85rem;line-height:1.4;padding-top:1.5rem}
 </style>
 </head>
 <body>
-<h1>veles research</h1>
+<main>
+<img src="assets/veles-mark.png" alt="veles labs logo">
+<h1>veles labs</h1>
 <p>the super intelligence that models planet earth</p>
 <p>new york city</p>
 <p>contact: <a href="mailto:john@veleslabs.ai">john@veleslabs.ai</a></p>
+</main>
 <footer>vēles (noun), the slavic god of the underworld, wilderness, magic, and cattle.</footer>
 <script>if (location.hash) history.replaceState(null, '', location.pathname);</script>
 </body>
